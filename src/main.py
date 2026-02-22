@@ -1,7 +1,7 @@
-from parser import parse_file
-from graph_builder import build_graph
+from backend.parser import parse_file
+from backend.graph_builder import build_graph
 from change_intent import get_change_intent
-from blast_radius import analyze_impact
+from backend.blast_radius import analyze_impact
 
 functions = parse_file("sample_codebase/app.py")
 graph = build_graph(functions)

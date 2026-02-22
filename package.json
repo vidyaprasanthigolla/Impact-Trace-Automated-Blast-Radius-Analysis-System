@@ -1,0 +1,15 @@
+{
+  "name": "impact-trace",
+  "version": "1.0.0",
+  "description": "Automated Blast Radius Analysis System",
+  "scripts": {
+    "predeploy": "echo Preparing deployment...",
+    "deploy": "gh-pages -d frontend",
+    "start": "npx serve frontend"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1",
+    "serve": "^14.2.1"
+  },
+  "homepage": "https://vidyaprasanthigolla.github.io/Impact-Trace-Automated-Blast-Radius-Analysis-System"
+}
